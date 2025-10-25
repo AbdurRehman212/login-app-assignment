@@ -1,124 +1,51 @@
-# Android Login App - Developer Guide
+# Android Login App – Assignment 2
 
-This repository provides a complete technical overview and implementation details for the **Android Login App**.  
-It helps students/developers understand the project structure, environmental setup, and functionality.
-
----
-
-## Overview
-
-This Android application demonstrates:
-- Basic **UI design** using XML layouts
-- Handling **user input** through EditText
-- Button **event handling** in Java
-- Displaying **Toast** messages and **TextView updates**
+This project is an extended version of the base login app provided by our instructor.  
+It includes complete authentication flow and multiple activities using Java & XML in Android Studio.
 
 ---
 
-## Project Setup
+## ✅ Features Implemented
 
-Follow these steps to clone and open the project in **Android Studio**:
-
-### 1 Clone the Repository
-```bash
-git clone https://github.com/Azzzhar7/android-login-app.git
-cd android-login-app
-```
-
-### 2 Open in Android Studio
-1. Launch **Android Studio**  
-2. Click **File → Open**  
-3. Select the cloned project folder  
-4. Wait for **Gradle build** and **sync** to complete automatically  
-   *(If prompted, click **Sync Now** or **Build → Rebuild Project**)*
-
-### 3 Run the App
-1. Connect a physical device or start an **Android Emulator**  
-2. Click the **Run ▶️** button  
-3. The app will install and launch automatically  
+✔ Hardcoded Login Authentication (Username: **admin**, Password: **12345**)  
+✔ Registration Screen (RegisterActivity)  
+✔ Forgot Password Screen (ForgotPasswordActivity)  
+✔ Reset Password Screen (ResetPasswordActivity)  
+✔ Home Screen After Successful Login (HomeActivity)  
+✔ Navigation Between Screens Using `Intent`  
+✔ Toast Messages for Validation  
 
 ---
 
-## Gradle Configuration (for reference)
-The following key settings are already defined in the `build.gradle (Module: app)` file:
+## 📱 Activities & Navigation Flow
 
-- **compileSdk:** 36  
-- **minSdk:** 24  
-- **targetSdk:** 36  
-- **Java version:** 11  
-
-No manual changes are needed.
-
----
-
-## Alternatively Create a New Project
-
-Follow these steps to use it's code for your existing/new android project in **Android Studio**:
-
-### 1 Create a New Project
-1. Open **Android Studio**
-2. Select **New Project → Empty Activity**
-3. Set:
-   - Name: `MyApplication`
-   - Package name: `com.example.myapplication`
-   - Language: **Java**
-   - Minimum SDK: **API 24: Android 7.0 (Nougat)** or higher
-4. Click **Finish**
+| Screen Name | Purpose |
+|-------------|---------|
+| `MainActivity` | Login screen (start screen) |
+| `RegisterActivity` | Allows user to create an account (UI only) |
+| `ForgotPasswordActivity` | Takes email to reset password |
+| `ResetPasswordActivity` | Enter new password & confirm |
+| `HomeActivity` | Shown after successful login |
 
 ---
 
-### 2 Add New Activity Layout and Java Class Files
-1. Replace the default `activity_main.xml` layout with your custom login UI design.  
-   - Add input fields for **username** and **password**  
-   - Add **Login** and **Reset** buttons  
-   - Add a **TextView** to show output messages  
+## ▶ How to Run This App
 
-2. In `MainActivity.java`, implement:
-   - `onCreate()` method to handle layout setup and button listeners  
-   - `login(View v)` method for validating inputs and showing messages  
-   - A **Reset** button to clear fields and display a Toast message  
+1. Open project in **Android Studio**
+2. Connect Emulator or Physical Android Device
+3. Click on **Run ▶**
+4. Use this login:
+   - **Username:** admin  
+   - **Password:** 12345
 
 ---
 
-### 3 Add Drawable Resources
-- Place your logo image inside `app/src/main/res/drawable/`  
-- Example file name: `logo.png`  
+## 💻 Technologies Used
 
----
+- Java (Android)
+- XML (UI Layouts)
+- Intents (Navigation)
+- Toast Messages  
+- Android Studio (Hedgehog/Arctic Fox or later)
 
-### 4 Run the App
-1. Click **Run ▶️** in Android Studio  
-2. Enter any username and password  
-3. Click **Login** or **Reset**  
-4. Observe the Toast and TextView messages  
 
----
-
-## Developer Notes
-- Use **Toast** for short notifications  
-- Use **TextView** for output messages  
-- Validate user input to prevent empty fields  
-- Add database or Firebase authentication later for production use  
-- Use **Material Design components** for modern UI styling  
-
----
-
-## Git Setup
-
-Run the following commands to initialize and push this project to your GitHub repository:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/your-username/android-login-app.git
-git push -u origin main
-```
-
----
-
-## **Contact**
-**Author:** Muhammad Azhar  
-- *Email: [muhammadazhar@uaar.edu.pk](mailto:muhammadazhar@uaar.edu.pk)*  
-- *LinkedIn: [https://www.linkedin.com/in/azzzhar7/](https://www.linkedin.com/in/azzzhar7/)*
